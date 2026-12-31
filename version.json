@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.3.10-rw5lite",
+  "versionCode": 32,
+  "versionName": "1.3.11-rw5lite",
   "apkUrl": "https://raw.githubusercontent.com/hand1/q-nav-releases/refs/heads/main/dist/Q-Nav.apk",
-  "sha256": "4f08fc5d247a0f84e59af3a27122875aa281137da71f8b9d45b41c067c2bf183",
-  "notes": "Tombol Tes Notifikasi Gempa ke Jam di layar utama untuk menguji notifikasi & getar gempa tanpa menunggu gempa nyata."
+  "sha256": "2062f549d88b5eb2518727e112d81d4d7aba1bad65914554da7a93ac89d02434",
+  "notes": "Pilihan mode notifikasi gempa: Dirasakan (hanya gempa dekat lokasi) atau Indonesia (semua gempa terasa terbaru dari BMKG)."
 }
