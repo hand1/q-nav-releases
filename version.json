@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.3.9-rw5lite",
+  "versionCode": 31,
+  "versionName": "1.3.10-rw5lite",
   "apkUrl": "https://raw.githubusercontent.com/hand1/q-nav-releases/refs/heads/main/dist/Q-Nav.apk",
-  "sha256": "9da79372ccc4680ead81cf5c6f5b6ca177f97a1ee826515f1fd5e0cca2d10c56",
-  "notes": "Peringatan gempa otomatis: cek data BMKG tiap menit (gempa terasa di sekitar lokasi) dan teruskan notifikasi gempa Google/Info BMKG ke jam lewat Mi Fitness."
+  "sha256": "4f08fc5d247a0f84e59af3a27122875aa281137da71f8b9d45b41c067c2bf183",
+  "notes": "Tombol Tes Notifikasi Gempa ke Jam di layar utama untuk menguji notifikasi & getar gempa tanpa menunggu gempa nyata."
 }
